@@ -50,6 +50,24 @@ Python provides different file modes for reading, writing, and appending data to
 4. **`w+`**: opens a file for both reading and writing. It creates the file if needed and erases existing contents.
 5. **`a`**: opens a file for appending. New data is added at the end older data is not affected or deleted; the file is created if it does not exist.
 6. **`a+`**: opens a file for both reading and appending. The file is created if it does not exist.
+
+###Json 
+> JSON - JavaScript Object Notation
+> It is in document format
+> It is used in Api Calling 
+> It is in Raw-Data format
+
+##Method
+'''
+import json 
+students={
+"id":101,
+"Name":Kavish,
+"Age":20
+"Salary":120000
+"Department":"CSE"
+}
+'''
 ---
 
 <div align="center">
