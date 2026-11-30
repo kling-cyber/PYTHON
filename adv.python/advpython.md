@@ -72,7 +72,7 @@ students = {
     "Department": "CSE"
 }
 ```
-
+- dump is used to convert Object format into Json format
 ---
 
 <div align="center">
