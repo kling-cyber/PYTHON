@@ -48,7 +48,7 @@ Python provides different file modes for reading, writing, and appending data to
 2. **`r+`**: opens an existing file for both reading and writing. It does not erase the existing contents.
 3. **`w`**: opens a file for writing. It creates the file if it does not exist and erases existing contents if it does.
 4. **`w+`**: opens a file for both reading and writing. It creates the file if needed and erases existing contents.
-5. **`a`**: opens a file for appending. New data is added at the end; the file is created if it does not exist.
+5. **`a`**: opens a file for appending. New data is added at the end older data is not affected or deleted; the file is created if it does not exist.
 6. **`a+`**: opens a file for both reading and appending. The file is created if it does not exist.
 ---
 
