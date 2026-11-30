@@ -73,6 +73,7 @@ students = {
 }
 ```
 - dump is used to convert Object format into Json format
+- load is used to load/read data of Json format
 ---
 
 <div align="center">
