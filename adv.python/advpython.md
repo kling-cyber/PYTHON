@@ -99,6 +99,18 @@ students = {
 >
 > 🔹 It provides data analysis similar to the Groww app.
 
+### ⚙️ Installing Streamlit
+
+> 🔹 Streamlit can be installed using Python's package installer, `pip`.
+
+**💡 Command**
+
+```bash
+python -m pip install streamlit
+```
+
+> 💡 **Note:** Run this command in the VS Code terminal or Command Prompt, not inside a Python file.
+
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
