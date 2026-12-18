@@ -53,13 +53,15 @@ Python provides different file modes for reading, writing, and appending data to
 
 ### 🧾 JSON
 
-> **JSON** stands for JavaScript Object Notation.
+> 🔹 **JSON** stands for **JavaScript Object Notation**.
+>
+> 🔹 It is a document format.
+>
+> 🔹 It is used in API calls.
+>
+> 🔹 It represents data in a raw-data format.
 
-- It is a document format.
-- It is used in API calls.
-- It represents data in a raw-data format.
-
-### ⚙️ Method
+### ⚙️ Methods
 
 ```python
 import json
@@ -72,21 +74,33 @@ students = {
     "Department": "CSE"
 }
 ```
-- dump is used to convert Object format into Json format
-- load is used to load/read data of Json format
+
+> 🔹 `dump` is used to convert Object format into Json format.
+>
+> 🔹 `load` is used to load/read data of Json format.
+
 ---
-##STREAMLIT
-- Streamlit is a framework of python
-- Streamlit provides own structure
-- Streamlit is used to create a data visualization for data analysis
-- Streamlit creates its own dashboard structure
-- Streamlit provides data analysis just like grow app
-- Streamlit provides GUI just like web app
-###How to install and use StreamLit :
-- Create an app name with analysis=app via venv
-- Create a dashboard.py file inside of app
-- Create a requirements.txt file
--Write all external lib of python in requirements.txt file
+
+## 🌐 Streamlit
+
+> 🔹 Streamlit is a framework of python.
+>
+> 🔹 Streamlit provides own structure.
+>
+> 🔹 Streamlit is used to create a data visualization for data analysis.
+>
+> 🔹 Streamlit creates its own dashboard structure.
+>
+> 🔹 Streamlit provides data analysis just like grow app.
+>
+> 🔹 Streamlit provides GUI just like web app.
+
+### ⚙️ How to Install and Use Streamlit
+
+1. Create an app name with analysis=app via venv.
+2. Create a `dashboard.py` file inside of app.
+3. Create a `requirements.txt` file.
+4. Write all external lib of python in `requirements.txt` file.
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
