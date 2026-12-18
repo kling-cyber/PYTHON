@@ -95,6 +95,40 @@ students = {
 >
 > 🔹 Streamlit provides GUI just like web app.
 
+### 🧩 Streamlit Widgets
+
+| Category | Widget | Description |
+|---|---|---|
+| **Button** | `st.button()` | Displays a clickable button. |
+| **Button** | `st.download_button()` | Provides a button to download a file or data. |
+| **Button** | `st.form_submit_button()` | Submits the inputs inside a form. |
+| **Button** | `st.link_button()` | Displays a button that opens a URL. |
+| **Button** | `st.menu_button()` | Displays a menu button with selectable options. |
+| **Button** | `st.page_link()` | Displays a link to another page in a multipage app. |
+| **Selection** | `st.checkbox()` | Displays a checkbox for selecting or deselecting an option. |
+| **Selection** | `st.color_picker()` | Allows the user to select a color. |
+| **Selection** | `st.feedback()` | Displays a rating or feedback button group. |
+| **Selection** | `st.multiselect()` | Allows the user to select multiple options from a list. |
+| **Selection** | `st.pills()` | Displays selectable pill-shaped buttons. |
+| **Selection** | `st.radio()` | Allows the user to select one option from a group. |
+| **Selection** | `st.segmented_control()` | Displays a group of selectable segmented buttons. |
+| **Selection** | `st.select_slider()` | Allows the user to select an option or range from a list. |
+| **Selection** | `st.selectbox()` | Displays a dropdown list for selecting one option. |
+| **Selection** | `st.toggle()` | Displays an on/off switch. |
+| **Numeric Input** | `st.number_input()` | Accepts a numerical value. |
+| **Numeric Input** | `st.slider()` | Allows the user to select a value using a slider. |
+| **Date and Time** | `st.date_input()` | Allows the user to select a date. |
+| **Date and Time** | `st.datetime_input()` | Allows the user to select a date and time. |
+| **Date and Time** | `st.time_input()` | Allows the user to select a time. |
+| **Text Input** | `st.text_input()` | Accepts a single line of text. |
+| **Text Input** | `st.text_area()` | Accepts multiple lines of text. |
+| **Text Input** | `st.chat_input()` | Provides a text input field for chat messages. |
+| **Other** | `st.pagination()` | Displays pagination controls for navigating pages. |
+| **Other** | `st.audio_input()` | Allows the user to record audio using a microphone. |
+| **Other** | `st.data_editor()` | Displays data in an editable table. |
+| **Other** | `st.file_uploader()` | Allows the user to upload files. |
+| **Other** | `st.camera_input()` | Allows the user to capture an image using a camera. |
+
 ### ⚙️ How to Install and Use Streamlit
 
 1. Create an app name with analysis=app via venv.
