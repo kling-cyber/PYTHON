@@ -119,6 +119,9 @@ students = {
 2. Create a `dashboard.py` file inside of app.
 3. Create a `requirements.txt` file.
 4. Write all external lib of python in `requirements.txt` file.
+
+### How to start 
+python -m streamlit run app.py
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
