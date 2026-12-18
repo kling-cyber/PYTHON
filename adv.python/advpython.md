@@ -102,6 +102,7 @@ students = {
 | `st.title()` | Displays the main title of the app. |
 | `st.header()` | Displays a section heading. |
 | `st.write()` | Displays text, data, and other supported content. |
+| `st.success()` | Displays a success message in a green message box. |
 | `st.dataframe()` | Displays data in an interactive table. |
 | `st.metric()` | Displays a key performance indicator with an optional change indicator. |
 | `st.button()` | Displays a clickable button. |
