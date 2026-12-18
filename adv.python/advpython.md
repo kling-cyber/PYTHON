@@ -120,8 +120,11 @@ students = {
 3. Create a `requirements.txt` file.
 4. Write all external lib of python in `requirements.txt` file.
 
-### How to start 
+### 🚀 How to Start Streamlit
+
+```bash
 python -m streamlit run app.py
+```
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
