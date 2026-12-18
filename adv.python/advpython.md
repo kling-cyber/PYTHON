@@ -95,6 +95,16 @@ students = {
 >
 > 🔹 Streamlit provides GUI just like web app.
 
+### 🖥️ Streamlit Display Elements
+
+| Function | Description |
+|---|---|
+| `st.title()` | Displays a large title. |
+| `st.header()` | Displays a section heading. |
+| `st.write()` | Displays text, data, and other supported content. |
+| `st.dataframe()` | Displays data in an interactive table. |
+| `st.metric()` | Displays a key performance indicator with an optional change indicator. |
+
 ### 🧩 Streamlit Widgets
 
 | Category | Widget | Description |
