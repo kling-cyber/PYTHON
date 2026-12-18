@@ -75,7 +75,12 @@ students = {
 - dump is used to convert Object format into Json format
 - load is used to load/read data of Json format
 ---
-
+STREAMLIT
+- Streamlit is a framework of python
+- Streamlit provides own structure
+- Streamlit is used to create a data visualization for data analysis
+- Streamlit creates its own dashboard structure
+- Streamlit provides data analysis just like grow app
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
