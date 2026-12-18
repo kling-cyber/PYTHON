@@ -97,20 +97,20 @@ students = {
 
 ### 📋 Streamlit Functions
 
-| Function | Status |
+| Function | Description |
 |---|---|
-| `st.title()` | Missing |
-| `st.header()` | Missing |
-| `st.write()` | Missing |
-| `st.dataframe()` | Missing |
-| `st.metric()` | Missing |
-| `st.button()` | Present |
-| `st.download_button()` | Present |
-| `st.selectbox()` | Present |
-| `st.multiselect()` | Present |
-| `st.file_uploader()` | Present |
-| `st.sidebar` | Missing |
-| `st.plotly_chart()` | Missing |
+| `st.title()` | Displays the main title of the app. |
+| `st.header()` | Displays a section heading. |
+| `st.write()` | Displays text, data, and other supported content. |
+| `st.dataframe()` | Displays data in an interactive table. |
+| `st.metric()` | Displays a key performance indicator with an optional change indicator. |
+| `st.button()` | Displays a clickable button. |
+| `st.selectbox()` | Displays a dropdown list for selecting one option. |
+| `st.multiselect()` | Allows the user to select multiple options from a list. |
+| `st.file_uploader()` | Allows the user to upload files. |
+| `st.sidebar` | Creates a sidebar area for app content and controls. |
+| `st.plotly_chart()` | Displays an interactive Plotly chart. |
+| `st.download_button()` | Provides a button to download a file or data. |
 
 ### ⚙️ How to Install and Use Streamlit
 
