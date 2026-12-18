@@ -51,27 +51,15 @@ Python provides different file modes for reading, writing, and appending data to
 5. **`a`**: opens a file for appending. New data is added at the end; older data is not affected or deleted. The file is created if it does not exist.
 6. **`a+`**: opens a file for both reading and appending. The file is created if it does not exist.
 
----
+### 🧾 JSON
 
----
+> **JSON** stands for JavaScript Object Notation.
 
-## 🧾 JSON
+- It is a document format.
+- It is used in API calls.
+- It represents data in a raw-data format.
 
-> 🔹 **JSON** stands for **JavaScript Object Notation**.
->
-> 🔹 It is a document format.
->
-> 🔹 It is used in API calls.
->
-> 🔹 It represents data in a raw-data format.
-
-### ⚙️ Methods
-
-> 🔹 `dump()` is used to convert Python object data into JSON format.
->
-> 🔹 `load()` is used to load or read data in JSON format.
-
-**💡 Example**
+### ⚙️ Method
 
 ```python
 import json
@@ -84,33 +72,21 @@ students = {
     "Department": "CSE"
 }
 ```
-
+- dump is used to convert Object format into Json format
+- load is used to load/read data of Json format
 ---
-
-## 🌐 Streamlit
-
-> 🔹 **Streamlit** is a Python framework.
->
-> 🔹 Streamlit provides its own structure.
->
-> 🔹 It is used to create data visualizations for data analysis.
->
-> 🔹 Streamlit creates its own dashboard structure.
->
-> 🔹 It provides data analysis similar to the Groww app.
-
-### ⚙️ Installing Streamlit
-
-> 🔹 Streamlit can be installed using Python's package installer, `pip`.
-
-**💡 Command**
-
-```bash
-python -m pip install streamlit
-```
-
-> 💡 **Note:** Run this command in the VS Code terminal or Command Prompt, not inside a Python file.
-
+##STREAMLIT
+- Streamlit is a framework of python
+- Streamlit provides own structure
+- Streamlit is used to create a data visualization for data analysis
+- Streamlit creates its own dashboard structure
+- Streamlit provides data analysis just like grow app
+- Streamlit provides GUI just like web app
+###How to install and use StreamLit :
+- Create an app name with analysis=app via venv
+- Create a dashboard.py file inside of app
+- Create a requirements.txt file
+-Write all external lib of python in requirements.txt file
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
