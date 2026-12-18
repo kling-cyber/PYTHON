@@ -94,6 +94,8 @@ students = {
 > 🔹 Streamlit provides data analysis just like grow app.
 >
 > 🔹 Streamlit provides GUI just like web app.
+> 
+> webhost url for phone  local host for webapp in laptop/local
 
 ### 📋 Streamlit Functions
 
