@@ -104,6 +104,8 @@ students = {
 | `st.write()` | Displays text, data, and other supported content. |
 | `st.dataframe()` | Displays data in an interactive table. |
 | `st.metric()` | Displays a key performance indicator with an optional change indicator. |
+| `st.sidebar` | Creates a sidebar area for app content and controls. |
+| `st.plotly_chart()` | Displays an interactive Plotly chart. |
 
 ### 🧩 Streamlit Widgets
 
