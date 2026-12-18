@@ -105,6 +105,7 @@ students = {
 | `st.dataframe()` | Missing |
 | `st.metric()` | Missing |
 | `st.button()` | Present |
+| `st.download_button()` | Present |
 | `st.selectbox()` | Present |
 | `st.multiselect()` | Present |
 | `st.file_uploader()` | Present |
