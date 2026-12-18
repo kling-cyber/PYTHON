@@ -51,15 +51,38 @@ Python provides different file modes for reading, writing, and appending data to
 5. **`a`**: opens a file for appending. New data is added at the end; older data is not affected or deleted. The file is created if it does not exist.
 6. **`a+`**: opens a file for both reading and appending. The file is created if it does not exist.
 
-### 🧾 JSON
+---
 
-> **JSON** stands for JavaScript Object Notation.
+## 🧾 JSON (JavaScript Object Notation)
 
-- It is a document format.
-- It is used in API calls.
-- It represents data in a raw-data format.
+> 🔹 **JSON** stands for **JavaScript Object Notation**.
+>
+> 🔹 It is a lightweight data-interchange format used to store and exchange data.
+>
+> 🔹 JSON is commonly used in APIs and web applications to send and receive data.
+>
+> 🔹 JSON data is represented using key-value pairs and arrays.
 
-### ⚙️ Method
+### ⚙️ Working with JSON in Python
+
+> 🐍 Python provides the built-in `json` module to work with JSON data.
+>
+> 🔹 Import the module using `import json`.
+>
+> 🔹 The `dump()` and `load()` methods are used when working with JSON files.
+>
+> 🔹 The `dumps()` and `loads()` methods are used when working with JSON strings.
+
+### 📚 Common JSON Methods
+
+| Method | Description |
+|---|---|
+| `json.dump()` | Writes Python data into a JSON file. |
+| `json.load()` | Reads JSON data from a file and converts it into Python data. |
+| `json.dumps()` | Converts Python data into a JSON-formatted string. |
+| `json.loads()` | Converts a JSON-formatted string into Python data. |
+
+### 💡 Example: Creating Python Data
 
 ```python
 import json
@@ -71,22 +94,185 @@ students = {
     "Salary": 120000,
     "Department": "CSE"
 }
+
+print(students)
 ```
-- dump is used to convert Object format into Json format
-- load is used to load/read data of Json format
+
+**📤 Output**
+
+```text
+{'id': 101, 'Name': 'Kavish', 'Age': 20, 'Salary': 120000, 'Department': 'CSE'}
+```
+
+### 💾 Writing JSON Data to a File Using `dump()`
+
+> 🔹 The `json.dump()` method writes Python data into a file in JSON format.
+>
+> 🔹 The `with` statement automatically closes the file after the operation.
+
+**💡 Example**
+
+```python
+import json
+
+students = {
+    "id": 101,
+    "Name": "Kavish",
+    "Age": 20,
+    "Department": "CSE"
+}
+
+with open("students.json", "w") as file:
+    json.dump(students, file, indent=4)
+```
+
+**📄 Contents of students.json**
+
+```json
+{
+    "id": 101,
+    "Name": "Kavish",
+    "Age": 20,
+    "Department": "CSE"
+}
+```
+
+> 💡 **Note:** The `indent=4` argument makes the JSON file easier to read by adding indentation.
+
+### 📖 Reading JSON Data from a File Using `load()`
+
+> 🔹 The `json.load()` method reads JSON data from a file and converts it into the corresponding Python object.
+
+**💡 Example**
+
+```python
+import json
+
+with open("students.json", "r") as file:
+    data = json.load(file)
+
+print(data)
+print(data["Name"])
+```
+
+**📤 Output**
+
+```text
+{'id': 101, 'Name': 'Kavish', 'Age': 20, 'Department': 'CSE'}
+Kavish
+```
+
+### 🔄 Converting Python Data and JSON Strings
+
+> 🔹 Use `json.dumps()` to convert a Python object into a JSON string.
+>
+> 🔹 Use `json.loads()` to convert a JSON string back into a Python object.
+
+**💡 Example**
+
+```python
+import json
+
+student = {"name": "Kavish", "age": 20}
+
+json_string = json.dumps(student)
+print(json_string)
+
+python_data = json.loads(json_string)
+print(python_data)
+print(python_data["name"])
+```
+
+**📤 Output**
+
+```text
+{"name": "Kavish", "age": 20}
+{'name': 'Kavish', 'age': 20}
+Kavish
+```
+
+> 💡 **Remember:**
+>
+> - `dump()` and `load()` work with files.
+> - `dumps()` and `loads()` work with JSON strings.
+
 ---
-##STREAMLIT
-- Streamlit is a framework of python
-- Streamlit provides own structure
-- Streamlit is used to create a data visualization for data analysis
-- Streamlit creates its own dashboard structure
-- Streamlit provides data analysis just like grow app
-- Streamlit provides GUI just like web app
-###How to install and use StreamLit :
-- Create an app name with analysis=app via venv
-- Create a dashboard.py file inside of app
-- Create a requirements.txt file
--Write all external lib of python in requirements.txt file
+
+## 🌐 Streamlit
+
+> 🔹 **Streamlit** is an open-source Python framework used to create interactive web applications.
+>
+> 🔹 It is commonly used for data visualization, data analysis, and machine learning projects.
+>
+> 🔹 Streamlit provides ready-made components to display text, tables, charts, buttons, and other interactive elements.
+>
+> 🔹 It helps create dashboards and data applications using Python.
+
+### ⚙️ Installing Streamlit
+
+> 🔹 Streamlit can be installed using Python's package installer, `pip`.
+
+**💡 Command**
+
+```bash
+python -m pip install streamlit
+```
+
+> 💡 **Note:** Run this command in the VS Code terminal or Command Prompt, not inside a Python file.
+
+### 💻 Creating a Simple Streamlit Application
+
+> 🔹 Create a Python file named **app.py**.
+>
+> 🔹 Import Streamlit using `import streamlit as st`.
+>
+> 🔹 Use Streamlit functions to add content and interactive elements to the application.
+
+**💡 Example**
+
+```python
+import streamlit as st
+
+st.title("My First Streamlit App")
+st.write("Welcome to my application!")
+
+name = st.text_input("Enter your name")
+
+if st.button("Submit"):
+    st.write("Hello", name)
+```
+
+### ▶️ Running a Streamlit Application
+
+> 🔹 Open the terminal in the folder containing `app.py`.
+>
+> 🔹 Run the following command:
+
+```bash
+streamlit run app.py
+```
+
+> 🔹 Streamlit starts a local web server and opens the application in your browser.
+
+### 🧰 Common Streamlit Functions
+
+| Function | Description |
+|---|---|
+| `st.title()` | Displays a main title. |
+| `st.header()` | Displays a section heading. |
+| `st.subheader()` | Displays a smaller heading. |
+| `st.write()` | Displays text and other supported data. |
+| `st.text()` | Displays plain text. |
+| `st.button()` | Creates a clickable button. |
+| `st.text_input()` | Creates a text input field. |
+| `st.number_input()` | Creates a number input field. |
+| `st.checkbox()` | Creates a checkbox. |
+| `st.selectbox()` | Creates a dropdown selection box. |
+| `st.dataframe()` | Displays data in an interactive table. |
+| `st.line_chart()` | Displays a line chart. |
+
+> 💡 **Note:** Streamlit reruns the application script when a user interacts with a widget, such as clicking a button or changing an input.
+
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
