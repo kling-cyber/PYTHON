@@ -1,3 +1,0 @@
-# Starter dependencies for advanced Python exercises
-requests
-openpyxl
