@@ -1,0 +1,46 @@
+# Run in Git Bash from a suitable working directory.
+mkdir food-delivery-pipeline
+cd food-delivery-pipeline
+git init -b main
+mkdir -p src data/raw data/processed docs tests
+touch src/.gitkeep data/raw/.gitkeep data/processed/.gitkeep docs/.gitkeep tests/.gitkeep
+git add .
+git commit -m "feat: initialise project structure"
+cat > .gitignore <<'EOF'
+venv/
+.env
+__pycache__/
+*.pyc
+*.log
+config.ini
+secrets.json
+EOF
+cat > README.md <<'EOF'
+# Food Delivery Demand Analytics
+
+A console-based project for collecting mock restaurant records, managing delivery orders and calculating commissions consistently.
+
+| Folder | Purpose |
+| --- | --- |
+| src/ | Python source |
+| data/raw/ | Raw inputs |
+| data/processed/ | Saved records |
+| docs/ | Documentation |
+| tests/ | Tests |
+
+## Setup
+Create a virtual environment and install requests using pip install requests.
+
+## Usage
+Run python src/pipeline.py from the project root after adding the capstone source.
+EOF
+git add README.md .gitignore
+git commit -m "docs: add README and .gitignore"
+touch notes.log data/raw/orders_sample.txt
+git status
+# Capture your real terminal screenshot here.
+# Copy Task_4_Record_Manager.py into src/record_manager.py.
+git add src/record_manager.py
+git commit -m "feat: add record manager with JSON persistence"
+git log --oneline
+# Capture the actual log screenshot.
