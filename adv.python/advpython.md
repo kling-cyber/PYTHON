@@ -232,6 +232,18 @@ A (Parent Class) ──────► B (Derived / Child Class)
 2. Multilevel Inheritance
 3. Multiple Inheritance
 
+##### 1. Single Inheritance
+
+![B inherits from A.](images/single-inheritance.svg)
+
+##### 2. Multilevel Inheritance
+
+![B inherits from A, and C inherits from B.](images/multilevel-inheritance.svg)
+
+##### 3. Multiple Inheritance
+
+![C inherits from both A and B.](images/multiple-inheritance.svg)
+
 #### 💻 Example
 
 ```python
