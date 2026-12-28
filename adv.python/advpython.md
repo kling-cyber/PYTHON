@@ -218,7 +218,29 @@ class A:
 obj = A(10, 20)  # Here A() is an object of class A
 print("Product is:", obj.c)
 ```
+### Inheritance
+- Inheritance is used to access parent class properties by child class
+-                            A => b
+.                            |    |
+-            Parent class  <-|    |->Derived/child class
+#### Examples :
+```bash
+class Car:
+    def __init__(self, brand, model, year):
+        self.brand = brand
+        self.model = model
+        self.year = year
 
+class Mechanic(Car):
+    def __init__(self, brand, model, year, mechanicname):
+        super().__init__(brand, model, year)
+        self.mechanic = mechanicname
+
+# Example usage:
+service = Mechanic("Toyota", "Camry", 2022, "John")
+print(service.brand, service.model, service.year, "- Mechanic:", service.mechanic)
+```
+Note: Python use super method to access parent class properties into its child class
 ---
 
 <div align="center">
