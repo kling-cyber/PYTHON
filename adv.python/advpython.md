@@ -231,6 +231,7 @@ A (Parent Class) ──────► B (Derived / Child Class)
 1. Single Inheritance
 2. Multilevel Inheritance
 3. Multiple Inheritance
+4. Hierarchical Inheritance
 
 ##### 1. Single Inheritance
 
@@ -243,6 +244,10 @@ A (Parent Class) ──────► B (Derived / Child Class)
 ##### 3. Multiple Inheritance
 
 ![C inherits from both A and B.](images/multiple-inheritance.svg)
+
+##### 4. Hierarchical Inheritance
+
+![B and C both inherit directly from A.](images/hierarchical-inheritance.svg)
 
 #### 💻 Example
 
