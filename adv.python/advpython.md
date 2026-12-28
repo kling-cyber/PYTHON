@@ -127,51 +127,78 @@ students = {
 python -m streamlit run app.py
 ```
 
-## OOPS
-### What is OOPS in Python ?
-- OOPS stands for Object Oriented Structure Language
-- OOPS is object oritented
-- OOPS create class and object
-- OOPS provides security and data abstraction
-- OOPS hides main data from Users
-- OOPS is used to provide structure
-### Features of OOPS
-- inheritance
+---
+
+## 🧩 OOPS
+
+### 📖 What is OOPS in Python?
+
+> 🔹 OOPS stands for Object Oriented Structure Language.
+>
+> 🔹 OOPS is object-oriented.
+>
+> 🔹 OOPS creates class and object.
+>
+> 🔹 OOPS provides security and data abstraction.
+>
+> 🔹 OOPS hides main data from users.
+>
+> 🔹 OOPS is used to provide structure.
+
+### ⚙️ Features of OOPS
+
+- Inheritance
 - .
 - .
 - .
 - .
-### What is Class ?
-- A class is a group of members and its members functions
-- It is a BLUE PRINT of an object
-#### SYNTAX
-```bash
+
+### 🏗️ What is a Class?
+
+> 🔹 A class is a group of members and its member functions.
+>
+> 🔹 It is a **blueprint** of an object.
+
+#### 📝 Syntax
+
+```text
 class ClassName:
-member function():
-statements
-create an object of class 
+    member function():
+        statements
+
+create an object of class
 call the member function
 ```
-#### EXAMPLE
-```bash
--- BY CONSTRUCTOR
+
+#### 💻 Example — By Constructor
+
+```python
 class A:
-def__init__(self,name,age)
-self.name=name
-self.age=age
-//Create an object
-obj=A("Kavish",20)
-print("The details are:"obj.name,obj.age)
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+# Create an object
+obj = A("Kavish", 20)
+print("The details are:", obj.name, obj.age)
 ```
-```bash
+
+#### 💻 Example — Member Function
+
+```python
 class A:
-def details(name,age):
-print("My name is :",name)
-print("My age is",age)
-obj=A()
-A.details("Kavish",20)
+    def details(name, age):
+        print("My name is:", name)
+        print("My age is", age)
+
+obj = A()
+A.details("Kavish", 20)
 ```
-Note: A constructor is a same name of class and made by class+constructor/def__init__(self,variables) and called by self.variable
+
+> 📝 **Note:** A constructor is the same name of class and made by class + constructor / `def __init__(self, variables)` and called by `self.variable`.
+
+---
+
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
