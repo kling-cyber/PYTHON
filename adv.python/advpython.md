@@ -217,33 +217,44 @@ class A:
 obj = A(10, 20)  # Here A() is an object of class A
 print("Product is:", obj.c)
 ```
-### Inheritance
-- Inheritance is used to access parent class properties by child class
--                            A => b
-.                            |    |
--            Parent class  <-|    |->Derived/child class
-#### Types of Inheritance 
+
+### 🧬 Inheritance
+
+> 🔹 Inheritance is used to access parent class properties by a child class.
+
+```text
+A (Parent Class) ──────► B (Derived / Child Class)
+```
+
+#### 📋 Types of Inheritance
+
 1. Single Inheritance
-2. MultiLevel Inheritence
-3. Multiple Inheritence
-#### Examples :
-```bash
+2. Multilevel Inheritance
+3. Multiple Inheritance
+
+#### 💻 Example
+
+```python
 class Car:
     def __init__(self, brand, model, year):
         self.brand = brand
         self.model = model
         self.year = year
 
+
 class Mechanic(Car):
     def __init__(self, brand, model, year, mechanicname):
         super().__init__(brand, model, year)
         self.mechanic = mechanicname
 
+
 # Example usage:
 service = Mechanic("Toyota", "Camry", 2022, "John")
 print(service.brand, service.model, service.year, "- Mechanic:", service.mechanic)
 ```
-Note: Python use super method to access parent class properties into its child class
+
+> 📝 **Note:** Python uses the `super()` method to access parent class properties in its child class.
+
 ---
 
 <div align="center">
