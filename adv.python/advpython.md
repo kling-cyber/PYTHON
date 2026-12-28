@@ -171,7 +171,7 @@ print("My age is",age)
 obj=A()
 A.details("Kavish",20)
 ```
-Note: A constructor is a same name of class and made by def__init__()
+Note: A constructor is a same name of class and made by class+constructor/def__init__(self,variables) and called by self.variable
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
