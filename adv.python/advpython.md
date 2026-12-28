@@ -197,6 +197,22 @@ A.details("Kavish", 20)
 
 > 📝 **Note:** A constructor is the same name of class and made by class + constructor / `def __init__(self, variables)` and called by `self.variable`.
 
+### What is an OBJECT :
+- Object is an instance of class
+- Object is an example of class
+- Class and Object are co-related
+  
+####Example
+```bash
+class A:
+def__init__(self,a,b):
+    self.a=a
+    self.b=b
+    self.c=a*b
+//Create and object
+obj=A(10,20) here A() is object of class A
+print("Product is : ",obj.c)
+```
 ---
 
 <div align="center">
