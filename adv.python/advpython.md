@@ -126,6 +126,51 @@ students = {
 ```bash
 python -m streamlit run app.py
 ```
+
+## OOPS
+### What is OOPS in Python ?
+- OOPS stands for Object Oriented Structure Language
+- OOPS is object oritented
+- OOPS create class and object
+- OOPS provides security and data abstraction
+- OOPS hides main data from Users
+- OOPS is used to provide structure
+### Features of OOPS
+- inheritance
+- .
+- .
+- .
+- .
+### What is Class ?
+- A class is a group of members and its members functions
+- It is a BLUE PRINT of an object
+#### SYNTAX
+```bash
+class ClassName:
+member function():
+statements
+create an object of class 
+call the member function
+```
+#### EXAMPLE
+```bash
+-- BY CONSTRUCTOR
+class A:
+def__init__(self,name,age)
+self.name=name
+self.age=age
+//Create an object
+obj=A("Kavish",20)
+print("The details are:"obj.name,obj.age)
+```
+```bash
+class A:
+def details(name,age):
+print("My name is :",name)
+print("My age is",age)
+obj=A()
+A.details("Kavish",20)
+```
 <div align="center">
 
 ### 🐍✨ Advanced Python • Learn • Practice • Build ✨🐍
