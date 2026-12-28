@@ -148,10 +148,9 @@ python -m streamlit run app.py
 ### ⚙️ Features of OOPS
 
 - Inheritance
-- .
-- .
-- .
-- .
+- Encapsulation
+- Polymorphism
+- Abstraction
 
 ### 🏗️ What is a Class?
 
@@ -223,6 +222,10 @@ print("Product is:", obj.c)
 -                            A => b
 .                            |    |
 -            Parent class  <-|    |->Derived/child class
+#### Types of Inheritance 
+1. Single Inheritance
+2. MultiLevel Inheritence
+3. Multiple Inheritence
 #### Examples :
 ```bash
 class Car:
