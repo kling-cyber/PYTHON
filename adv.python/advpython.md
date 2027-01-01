@@ -468,6 +468,17 @@ Honda bike
 
 > 🔹 The loop calls `vehicle.show()` each time. `Car` and `Bike` each override `Vehicle.show()`, so the output changes with the object.
 
+## ENCAPSULATION
+> It is a feature of OOPS  used to wrap data/method into a single unit called class.
+> It restricts direct access to same object's components, which can prevent the accidental modification of the data.
+> This is done by making the attributes private and providing public getter and settler methods to access the values
+> Data visibility is done by access modifiers
+
+### Types of Modifiers
+1. Public modifier
+2. Protected modifier
+3. Private modifier
+
 ---
 
 <div align="center">
