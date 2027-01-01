@@ -237,19 +237,7 @@ A (Parent Class) ──────► B (Derived / Child Class)
 
 ![B inherits from A.](images/single-inheritance.svg)
 
-##### 2. Multilevel Inheritance
-
-![B inherits from A, and C inherits from B.](images/multilevel-inheritance.svg)
-
-##### 3. Multiple Inheritance
-
-![C inherits from both A and B.](images/multiple-inheritance.svg)
-
-##### 4. Hierarchical Inheritance
-
-![B and C both inherit directly from A.](images/hierarchical-inheritance.svg)
-
-#### 💻 Example
+###### 💻 Example
 
 ```python
 class Car:
@@ -270,7 +258,124 @@ service = Mechanic("Toyota", "Camry", 2022, "John")
 print(service.brand, service.model, service.year, "- Mechanic:", service.mechanic)
 ```
 
+**Output**
+
+```text
+Toyota Camry 2022 - Mechanic: John
+```
+
 > 📝 **Note:** Python uses the `super()` method to access parent class properties in its child class.
+
+##### 2. Multilevel Inheritance
+
+![B inherits from A, and C inherits from B.](images/multilevel-inheritance.svg)
+
+###### 💻 Example
+
+`ElectricCar` inherits from `Car`, which inherits from `Vehicle`.
+
+```python
+class Vehicle:
+    def start(self):
+        print("Vehicle started")
+
+
+class Car(Vehicle):
+    def drive(self):
+        print("Car is moving")
+
+
+class ElectricCar(Car):
+    def charge(self):
+        print("Battery is charging")
+
+
+car = ElectricCar()
+car.start()   # Inherited from Vehicle through Car
+car.drive()   # Inherited from Car
+car.charge()  # Defined in ElectricCar
+```
+
+**Output**
+
+```text
+Vehicle started
+Car is moving
+Battery is charging
+```
+
+##### 3. Multiple Inheritance
+
+![C inherits from both A and B.](images/multiple-inheritance.svg)
+
+###### 💻 Example
+
+`AllInOne` uses `scan_page()` from `Scanner` and `print_page()` from `Printer`.
+
+```python
+class Printer:
+    def print_page(self):
+        print("Printing a page")
+
+
+class Scanner:
+    def scan_page(self):
+        print("Scanning a page")
+
+
+class AllInOne(Printer, Scanner):
+    def copy_page(self):
+        self.scan_page()
+        self.print_page()
+
+
+machine = AllInOne()
+machine.copy_page()
+```
+
+**Output**
+
+```text
+Scanning a page
+Printing a page
+```
+
+##### 4. Hierarchical Inheritance
+
+![B and C both inherit directly from A.](images/hierarchical-inheritance.svg)
+
+###### 💻 Example
+
+`Car` and `Bike` both inherit `__init__()` directly from `Vehicle`.
+
+```python
+class Vehicle:
+    def __init__(self, brand):
+        self.brand = brand
+
+
+class Car(Vehicle):
+    def show(self):
+        print(self.brand, "car")
+
+
+class Bike(Vehicle):
+    def show(self):
+        print(self.brand, "bike")
+
+
+car = Car("Toyota")
+bike = Bike("Honda")
+car.show()
+bike.show()
+```
+
+**Output**
+
+```text
+Toyota car
+Honda bike
+```
 
 ---
 
