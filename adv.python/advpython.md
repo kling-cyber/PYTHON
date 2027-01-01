@@ -378,6 +378,25 @@ Honda bike
 ```
 
 ---
+## Polymorphism
+> Polymorphism is a feature of OOPS
+> It allows us to define methods in child class with the same name as defined in the parents class
+> It allows functions to use same name with different functionality
+
+### Types of Polymorphism 
+1. Compile time polymorphism (Method overloading) : It allows to use same method name with different functionality/different argument
+
+#### EXAMPLE
+```bash   
+class Car:
+    def __init__(self, brand, model, year):
+        self.brand = brand
+        self.model = model
+        self.year = year
+    def carinfo(self)
+    def carinfo(self,mechanicname)
+```
+3. Runtime Polymorphism (Method overriding)
 
 <div align="center">
 
