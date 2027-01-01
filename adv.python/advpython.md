@@ -378,25 +378,90 @@ Honda bike
 ```
 
 ---
-## Polymorphism
-> Polymorphism is a feature of OOPS
-> It allows us to define methods in child class with the same name as defined in the parents class
-> It allows functions to use same name with different functionality
 
-### Types of Polymorphism 
-1. Compile time polymorphism (Method overloading) : It allows to use same method name with different functionality/different argument
+## 🔀 Polymorphism
 
-#### EXAMPLE
-```bash   
+> 🔹 Polymorphism is a feature of object-oriented programming (OOP).
+>
+> 🔹 The same method call can perform different actions depending on the object.
+
+### 📋 Types of Polymorphism
+
+#### 1. Compile-Time Polymorphism (Method Overloading)
+
+Method overloading allows methods with the same name to accept different numbers or types of arguments. In languages like Java, the compiler selects the matching method.
+
+> 📝 **Python note:** If you define `carinfo()` twice in the same class, the second definition replaces the first. Python lets us support both calls with one optional parameter. This gives us similar behaviour without compile-time overloading.
+
+##### 💻 Example
+
+```python
 class Car:
     def __init__(self, brand, model, year):
         self.brand = brand
         self.model = model
         self.year = year
-    def carinfo(self)
-    def carinfo(self,mechanicname)
+
+    def carinfo(self, mechanicname=None):
+        details = f"{self.brand} {self.model} {self.year}"
+        if mechanicname is not None:
+            details += f" - Mechanic: {mechanicname}"
+        print(details)
+
+
+car = Car("Toyota", "Camry", 2022)
+car.carinfo()
+car.carinfo("John")
 ```
-3. Runtime Polymorphism (Method overriding)
+
+**Output**
+
+```text
+Toyota Camry 2022
+Toyota Camry 2022 - Mechanic: John
+```
+
+#### 2. Runtime Polymorphism (Method Overriding)
+
+A child class can define its own version of a method inherited from its parent class. Python chooses which version to run based on the object calling the method.
+
+##### 💻 Example
+
+```python
+class Vehicle:
+    def __init__(self, brand):
+        self.brand = brand
+
+    def show(self):
+        print(self.brand, "vehicle")
+
+
+class Car(Vehicle):
+    def show(self):
+        print(self.brand, "car")
+
+
+class Bike(Vehicle):
+    def show(self):
+        print(self.brand, "bike")
+
+
+vehicles = [Vehicle("Ford"), Car("Toyota"), Bike("Honda")]
+for vehicle in vehicles:
+    vehicle.show()
+```
+
+**Output**
+
+```text
+Ford vehicle
+Toyota car
+Honda bike
+```
+
+> 🔹 The loop calls `vehicle.show()` each time. `Car` and `Bike` each override `Vehicle.show()`, so the output changes with the object.
+
+---
 
 <div align="center">
 
