@@ -381,17 +381,22 @@ Honda bike
 
 ## 🔀 Polymorphism
 
-> 🔹 Polymorphism is a feature of object-oriented programming (OOP).
+> 🔹 **Polymorphism** means different objects can respond to the same method call in their own way.
 >
-> 🔹 The same method call can perform different actions depending on the object.
+> 🔹 Think of asking each vehicle to describe itself. You call `show()` on both objects. The car prints `Toyota car`, and the bike prints `Honda bike`.
 
 ### 📋 Types of Polymorphism
 
 #### 1. Compile-Time Polymorphism (Method Overloading)
 
-Method overloading allows methods with the same name to accept different numbers or types of arguments. In languages like Java, the compiler selects the matching method.
+**Method overloading** means giving several methods the same name but different inputs. In languages like Java, the compiler uses the inputs to choose which method to run.
 
-> 📝 **Python note:** If you define `carinfo()` twice in the same class, the second definition replaces the first. Python lets us support both calls with one optional parameter. This gives us similar behaviour without compile-time overloading.
+> 🐍 **How Python handles this example**
+>
+> Python keeps only the last version if you define `carinfo()` twice in the same class. Here we use one method with an optional input instead.
+>
+> - `car.carinfo()` shows the car details.
+> - `car.carinfo("John")` also shows the mechanic’s name.
 
 ##### 💻 Example
 
@@ -423,7 +428,9 @@ Toyota Camry 2022 - Mechanic: John
 
 #### 2. Runtime Polymorphism (Method Overriding)
 
-A child class can define its own version of a method inherited from its parent class. Python chooses which version to run based on the object calling the method.
+**Method overriding** means a child class gives its own version of a method it gets from its parent.
+
+Here, `Vehicle` already has a `show()` method. When you call `show()` on a `Car` object, Python runs the version written inside `Car`.
 
 ##### 💻 Example
 
